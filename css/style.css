@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: pink;
+}
+
+.square {
+    background-color: grey;
+    height: 300px;
+    width: 300px;
+    color: aqua;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 750;
+    margin: 50px;
+    padding: 110px;
+    border: 8px;
+    border-style: solid;
+    border-color: teal;
+    border-radius: 50% 0 50% 0;
+}
+
+.circle {
+    background-color: rgb(255, 210, 192);
+    color: rgba(165, 42, 42, 0.897);
+    height: 200px;
+    width: 200px;
+    text-align: center;
+    /* align-content: center; */
+    margin-left: 80px;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    border: 9px;
+    border-style: solid;
+    border-radius: 100%;
+
+}
+
+img {
+    width: 300px;
+}
